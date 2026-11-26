@@ -11,6 +11,7 @@
 	"formeditor": "Form editor",
 	"forms-api-get-definitions-no-name": "Name parameter must be set for type \"get-definition\"",
 	"forms-api-get-definitions-not-exist": "Form \"$1\" does not exist",
+	"forms-api-form-submit-empty-data": "Form submission contains no data",
 	"forms-target-json-page-summary": "Edit by form: $1",
 	"forms-error-no-form-specified": "No form is specified",
 	"forms-form-edit-title": "Edit $1",
