@@ -14,6 +14,7 @@
 	"formeditor": "Special page name for [[Special:FormEditor]] special page",
 	"forms-api-get-definitions-no-name": "Error message when no name was given for \"name\" parameter in the \"forms-get-definitions\" api module",
 	"forms-api-get-definitions-not-exist": "Error message when the definition to the given name in the \"name\" parameter does not exist in the \"forms-get-definitions\" api module",
+	"forms-api-form-submit-empty-data": "Error message when the \"data\" provided to the \"forms-form-submit\" api module is empty",
 	"forms-target-json-page-summary": "Default summary on page save when no summary was given on a form edit.\n*$1 - Name of the form, that was used to edit the page",
 	"forms-error-no-form-specified": "Error message, when no form is specified",
 	"forms-form-edit-title": "Display title on action form edit.\n* $1 - Name of the page, that is about to be created by the form\n\n{{Identical|Edit}}",
