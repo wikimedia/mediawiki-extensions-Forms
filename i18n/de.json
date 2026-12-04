@@ -115,5 +115,6 @@
 	"forms-page-already-exists-no-form": "Diese Seite existiert bereits, wurde aber nicht durch ein Formular erstellt.",
 	"forms-definitions-not-exist": "Das Formular \"$1“ existiert nicht.",
 	"forms-action-edit-with-form": "Mit Formular bearbeiten",
-	"bs-extendedsearch-search-center-filter-document-type-formdefinition-label": "Formulardefinition"
+	"bs-extendedsearch-search-center-filter-document-type-formdefinition-label": "Formulardefinition",
+	"forms-api-form-submit-empty-data": "Die Formularübermittlung enthält keine Daten"
 }
