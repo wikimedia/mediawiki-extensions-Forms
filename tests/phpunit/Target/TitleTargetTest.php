@@ -34,7 +34,7 @@ class TitleTargetTest extends TestCase {
 	 */
 	public function testTargets(
 		string $targetClass, array $targetParams, array $formParams,
-		?Title $expectedTitle, bool $expectException = false
+		?string $expectedTitle, bool $expectException = false
 	) {
 		$updater = $this->createMock( PageUpdater::class );
 		$wikiPage = $this->createMock( WikiPage::class );
@@ -45,7 +45,7 @@ class TitleTargetTest extends TestCase {
 			$wikiPageFactory
 				->expects( $this->once() )
 				->method( 'newFromTitle' )
-				->with( $expectedTitle )
+				->with( $expectedTitle ? $this->getTitleMock( $expectedTitle ) : $expectedTitle )
 				->willReturn( $wikiPage );
 		} else {
 			$this->expectException( \RuntimeException::class );
@@ -88,7 +88,7 @@ class TitleTargetTest extends TestCase {
 	/**
 	 * @return array[]
 	 */
-	protected function provideData(): array {
+	public static function provideData(): array {
 		return [
 			'json-target-given-title' => [
 				'target-class' => JsonOnWikiPage::class,
@@ -97,7 +97,7 @@ class TitleTargetTest extends TestCase {
 					'title' => 'TestPage.formdata',
 				],
 				'form-data' => [],
-				'expected-title' => $this->getTitleMock( 'TestPage.formdata' ),
+				'expected-title' => 'TestPage.formdata',
 			],
 			'json-target-predefined-title' => [
 				'target-class' => JsonOnWikiPage::class,
@@ -110,7 +110,7 @@ class TitleTargetTest extends TestCase {
 					'foo' => 'Value1',
 					'bar' => 'Value2',
 				],
-				'expected-title' => $this->getTitleMock( 'Dummy Value1 Value2 TestPage.formdata' ),
+				'expected-title' => 'Dummy Value1 Value2 TestPage.formdata',
 			],
 			'json-target-predefined-and-given-title' => [
 				'target-class' => JsonOnWikiPage::class,
@@ -123,7 +123,7 @@ class TitleTargetTest extends TestCase {
 					'foo' => 'Value1',
 					'bar' => 'Value2',
 				],
-				'expected-title' => $this->getTitleMock( 'TestPage.formdata' ),
+				'expected-title' => 'TestPage.formdata',
 			],
 			'json-target-predefined-title-missing-var' => [
 				'target-class' => JsonOnWikiPage::class,
@@ -145,7 +145,7 @@ class TitleTargetTest extends TestCase {
 					'title' => 'TestPage',
 				],
 				'form-data' => [],
-				'expected-title' => $this->getTitleMock( 'TestPage' ),
+				'expected-title' => 'TestPage',
 			],
 			'template-predefined-title' => [
 				'target-class' => Template::class,
@@ -158,7 +158,7 @@ class TitleTargetTest extends TestCase {
 					'foo' => 'Value1',
 					'bar' => 'Value2',
 				],
-				'expected-title' => $this->getTitleMock( 'Dummy Value1 Value2 TestPage' ),
+				'expected-title' => 'Dummy Value1 Value2 TestPage',
 			],
 			'template-predefined-and-given-title' => [
 				'target-class' => Template::class,
@@ -171,7 +171,7 @@ class TitleTargetTest extends TestCase {
 					'foo' => 'Value1',
 					'bar' => 'Value2',
 				],
-				'expected-title' => $this->getTitleMock( 'TestPage' ),
+				'expected-title' => 'TestPage',
 			],
 			'template-predefined-title-missing-var' => [
 				'target-class' => Template::class,
