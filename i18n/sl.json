@@ -9,6 +9,7 @@
 	"formeditor": "Urejevalnik obrazcev",
 	"forms-api-get-definitions-no-name": "Parameter imena mora biti nastavljen za tip »get-definition«",
 	"forms-api-get-definitions-not-exist": "Opredelitev »$1« ne obstaja",
+	"forms-api-form-submit-empty-data": "Predloženi obrazec ne vsebuje podatkov",
 	"forms-target-json-page-summary": "Urejanje po obrazcu: $1",
 	"forms-error-no-form-specified": "Določen ni noben obrazec",
 	"forms-form-edit-title": "Uredi $1",

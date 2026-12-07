@@ -10,6 +10,7 @@
 	"formeditor": "Editor de formularios",
 	"forms-api-get-definitions-no-name": "O parámetro de nome debe estar definido para o tipo «get-definition»",
 	"forms-api-get-definitions-not-exist": "O formulario «$1» non existe",
+	"forms-api-form-submit-empty-data": "O formulario enviado non contén datos",
 	"forms-target-json-page-summary": "Edición mediante o formulario: $1",
 	"forms-error-no-form-specified": "Non se especificou ningún formulario",
 	"forms-form-edit-title": "Editar «$1»",

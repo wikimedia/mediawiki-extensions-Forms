@@ -14,6 +14,7 @@
 	"formeditor": "表单编辑器",
 	"forms-api-get-definitions-no-name": "必须为类型“get-definition”设置名称参数",
 	"forms-api-get-definitions-not-exist": "表单“$1”不存在",
+	"forms-api-form-submit-empty-data": "表单提交中未包含任何数据",
 	"forms-target-json-page-summary": "按表单编辑：$1",
 	"forms-error-no-form-specified": "没有指定表单",
 	"forms-form-edit-title": "编辑$1",
