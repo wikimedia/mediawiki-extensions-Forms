@@ -103,5 +103,6 @@
 	"forms-form-editor-form-props-summary-label": "Povzetek",
 	"forms-form-editor-form-props-summary-placeholder": "Opišite, kaj ste spremenili",
 	"forms-target-page-label": "Ciljna stran",
-	"forms-editor-create-form-instance-label": "Ustvari s tem obrazcem"
+	"forms-editor-create-form-instance-label": "Ustvari s tem obrazcem",
+	"forms-api-form-submit-empty-data": "Predloženi obrazec ne vsebuje podatkov"
 }
