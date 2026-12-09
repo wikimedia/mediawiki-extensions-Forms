@@ -16,6 +16,7 @@
 	"formeditor": "محرر النموذج",
 	"forms-api-get-definitions-no-name": "يجب تعيين معلمة الاسم للنوع \"get-definition\"",
 	"forms-api-get-definitions-not-exist": "النموذج \"$1\" غير موجود",
+	"forms-api-form-submit-empty-data": "لا يحتوي نموذج الإرسال على أي بيانات",
 	"forms-target-json-page-summary": "تحرير حسب النموذج: $1",
 	"forms-error-no-form-specified": "لم يتم تحديد أي شكل",
 	"forms-form-edit-title": "تحرير $1",
