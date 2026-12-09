@@ -5,6 +5,7 @@
 			"Cigaryno",
 			"Mdktb",
 			"Meno25",
+			"Mohammed Qays",
 			"Mohanad",
 			"Mohanad Kh"
 		]
@@ -44,7 +45,7 @@
 	"forms-form-editor-prop-targetafteractiontypenone": "لا رد فعل",
 	"forms-form-editor-prop-targetafteractiontyperedirect": "إعادة توجيه",
 	"forms-form-editor-prop-targetafteractiontypecallback": "أتصل مرة أخرى",
-	"forms-form-editor-prop-targetafteractionurl": "إعادة التوجيه إلى URL",
+	"forms-form-editor-prop-targetafteractionurl": "تحويلة إلى URL",
 	"forms-form-editor-prop-targetafteractioncallback": "وظيفة رد JS (متقدمة)",
 	"forms-form-editor-prop-extends": "يمتد الشكل",
 	"forms-form-editor-prop-use-form-revs": "تتبع المراجعات",
