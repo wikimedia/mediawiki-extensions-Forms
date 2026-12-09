@@ -9,6 +9,7 @@
 	"formeditor": "Urejevalnik obrazcev",
 	"forms-api-get-definitions-no-name": "Parameter imena mora biti nastavljen za tip »get-definition«",
 	"forms-api-get-definitions-not-exist": "Opredelitev »$1« ne obstaja",
+	"forms-api-form-submit-empty-data": "Predloženi obrazec ne vsebuje podatkov",
 	"forms-target-json-page-summary": "Urejanje po obrazcu: $1",
 	"forms-error-no-form-specified": "Določen ni noben obrazec",
 	"forms-form-edit-title": "Uredi $1",
@@ -103,6 +104,5 @@
 	"forms-form-editor-form-props-summary-label": "Povzetek",
 	"forms-form-editor-form-props-summary-placeholder": "Opišite, kaj ste spremenili",
 	"forms-target-page-label": "Ciljna stran",
-	"forms-editor-create-form-instance-label": "Ustvari s tem obrazcem",
-	"forms-api-form-submit-empty-data": "Predloženi obrazec ne vsebuje podatkov"
+	"forms-editor-create-form-instance-label": "Ustvari s tem obrazcem"
 }
