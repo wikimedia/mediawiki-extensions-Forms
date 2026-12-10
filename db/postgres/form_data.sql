@@ -8,6 +8,7 @@ CREATE TABLE form_data (
   fd_form TEXT NOT NULL,
   fd_data TEXT NOT NULL,
   fd_user INT NOT NULL,
+  fd_actor BIGINT DEFAULT 0 NOT NULL,
   fd_timestamp TIMESTAMPTZ NOT NULL,
   PRIMARY KEY(fd_id)
 );

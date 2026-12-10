@@ -80,6 +80,9 @@
 	"AutoloadNamespaces": {
 		"MediaWiki\\Extension\\Forms\\": "src/"
 	},
+	"AutoloadClasses": {
+		"PopulateFormDataActor": "maintenance/PopulateFormDataActor.php"
+	},
 	"TestAutoloadNamespaces": {
 		"MediaWiki\\Extension\\Forms\\Tests\\": "tests/phpunit/"
 	},

@@ -8,6 +8,7 @@ CREATE TABLE /*_*/form_data (
   fd_form VARBINARY(255) NOT NULL,
   fd_data LONGTEXT NOT NULL,
   fd_user INT UNSIGNED NOT NULL,
+  fd_actor BIGINT UNSIGNED DEFAULT 0 NOT NULL,
   fd_timestamp BINARY(14) NOT NULL,
   PRIMARY KEY(fd_id)
 ) /*$wgDBTableOptions*/;

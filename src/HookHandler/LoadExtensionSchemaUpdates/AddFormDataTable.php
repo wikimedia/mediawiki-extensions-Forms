@@ -3,6 +3,7 @@
 namespace MediaWiki\Extension\Forms\HookHandler\LoadExtensionSchemaUpdates;
 
 use MediaWiki\Installer\Hook\LoadExtensionSchemaUpdatesHook;
+use PopulateFormDataActor;
 
 class AddFormDataTable implements LoadExtensionSchemaUpdatesHook {
 
@@ -17,5 +18,11 @@ class AddFormDataTable implements LoadExtensionSchemaUpdatesHook {
 			'form_data',
 			"$dir/db/$dbType/form_data.sql"
 		);
+		$updater->addExtensionField(
+			'form_data',
+			'fd_actor',
+			"$dir/db/$dbType/form_data_actor_patch.sql"
+		);
+		$updater->addPostDatabaseUpdateMaintenance( PopulateFormDataActor::class );
 	}
 }

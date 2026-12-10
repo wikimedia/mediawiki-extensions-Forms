@@ -41,6 +41,15 @@
 				}
 			},
 			{
+				"name": "fd_actor",
+				"type": "bigint",
+				"options": {
+					"unsigned": true,
+					"notnull": true,
+					"default": 0
+				}
+			},
+			{
 				"name": "fd_timestamp",
 				"type": "mwtimestamp",
 				"options": {
