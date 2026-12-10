@@ -6,5 +6,6 @@ CREATE TABLE /*_*/form_data (
   fd_id INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,
   fd_title BLOB DEFAULT '', fd_form BLOB NOT NULL,
   fd_data CLOB NOT NULL, fd_user INTEGER UNSIGNED NOT NULL,
+  fd_actor BIGINT UNSIGNED DEFAULT 0 NOT NULL,
   fd_timestamp BLOB NOT NULL
 );

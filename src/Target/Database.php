@@ -18,6 +18,7 @@ class Database implements ITarget {
 	public const FIELD_FORM = 'fd_form';
 	public const FIELD_DATA = 'fd_data';
 	public const FIELD_USER = 'fd_user';
+	public const FIELD_ACTOR = 'fd_actor';
 	public const FIELD_TIMESTAMP = 'fd_timestamp';
 
 	/**
@@ -201,6 +202,9 @@ class Database implements ITarget {
 			static::FIELD_FORM => $this->form,
 			static::FIELD_TITLE => $this->title,
 			static::FIELD_USER => $this->user->isAnon() === false ? $this->user->getID() : 0,
+			static::FIELD_ACTOR => $this->user->isRegistered()
+				? MediaWikiServices::getInstance()->getActorNormalization()->acquireActorId( $this->user, $this->db )
+				: 0,
 			static::FIELD_TIMESTAMP => wfTimestamp( TS_MW ),
 			static::FIELD_DATA => FormatJson::encode( $formsubmittedData )
 		];
