@@ -11,6 +11,7 @@
 	"formeditor": "양식 편집기",
 	"forms-api-get-definitions-no-name": "\"get-definition\" 유형의 경우 이름 매개변수를 설정해야 합니다",
 	"forms-api-get-definitions-not-exist": "\"$1\" 양식이 존재하지 않습니다",
+	"forms-api-form-submit-empty-data": "양식 제출 내용에 데이터가 없습니다",
 	"forms-target-json-page-summary": "양식으로 편집: $1",
 	"forms-error-no-form-specified": "지정된 양식이 없습니다",
 	"forms-form-edit-title": "$1 편집",
