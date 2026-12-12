@@ -2,7 +2,8 @@
 	"@metadata": {
 		"authors": [
 			"Darafsh",
-			"Jeeputer"
+			"Jeeputer",
+			"LProfo"
 		]
 	},
 	"formeditor": "ویرایشگر فرم",
@@ -22,7 +23,7 @@
 	"forms-form-editor-prop-targettitle": "عنوان",
 	"forms-form-editor-prop-targetafteraction": "اختصاص پس از عمل",
 	"forms-form-editor-prop-targettypejsononwikipage": "جی‌سان در برگهٔ ویکی",
-	"forms-form-editor-prop-targettypedatabase": "پایگاه داده",
+	"forms-form-editor-prop-targettypedatabase": "پایگاه‌داده",
 	"forms-form-editor-prop-targetafteractiontypenone": "فاقد عمل",
 	"forms-form-editor-prop-targetafteractiontyperedirect": "تغییرمسیر",
 	"forms-formelement-group-input": "ورودی‌ها",
