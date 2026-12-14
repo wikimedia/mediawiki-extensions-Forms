@@ -10,6 +10,7 @@
 	"formeditor": "Уредник на обрасци",
 	"forms-api-get-definitions-no-name": "Мора да биде зададен параметарот за име за типот „get-definition“",
 	"forms-api-get-definitions-not-exist": "Образецот „$1“ не постои",
+	"forms-api-form-submit-empty-data": "Поднесокот на образецот не содржи податоци",
 	"forms-target-json-page-summary": "Уредување со образец: $1",
 	"forms-error-no-form-specified": "Нема укажано образец",
 	"forms-form-edit-title": "Уреди $1",
